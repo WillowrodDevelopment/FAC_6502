@@ -1,0 +1,14 @@
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Constants/ProcessorSpeed.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Delegates/LoggingDelegate.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Extensions/Array+Helpers.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Extensions/Color+Helpers.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Extensions/Data+String.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Extensions/Int+Helpers.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Extensions/String+Helpers.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Extensions/UInt16+Helpers.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Extensions/UInt32+Helpers.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Extensions/UInt8+Helpers.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Hardware/RAM.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Models/LogcatModel.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/Services/LoggingService.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_Common/Sources/FAC_Common/StaticGlobals/IntegerGlobals.swift

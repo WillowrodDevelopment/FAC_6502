@@ -1,0 +1,109 @@
+{
+  "" : {
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502-primary.dia",
+    "emit-module-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502-primary-emit-module.dia",
+    "pch" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502-primary.swiftdeps"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Addressing.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Addressing.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Addressing.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Addressing.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Addressing.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Addressing.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Addressing.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Addressing.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Addressing~partial.swiftmodule"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Arithmetic.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Arithmetic.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Arithmetic.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Arithmetic.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Arithmetic.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Arithmetic.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Arithmetic.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Arithmetic.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Arithmetic~partial.swiftmodule"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Control.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Control.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Control.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Control.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Control.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Control.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Control.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Control.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Control~partial.swiftmodule"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Flags.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Flags.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Flags.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Flags.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Flags.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Flags.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Flags.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Flags.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Flags~partial.swiftmodule"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Logging.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Logging.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Logging.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Logging.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Logging.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Logging.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Logging.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Logging.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Logging~partial.swiftmodule"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Memory.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Memory.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Memory.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Memory.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Memory.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Memory.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Memory.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Memory.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Memory~partial.swiftmodule"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Opcodes.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Opcodes.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Opcodes.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Opcodes.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Opcodes.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Opcodes.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Opcodes.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Opcodes.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Opcodes~partial.swiftmodule"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Process.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Process.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Process.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Process.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Process.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Process.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Process.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Process.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/6502+Process~partial.swiftmodule"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/Constants/CPUConstants.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/CPUConstants.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/CPUConstants.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/CPUConstants.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/CPUConstants.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/CPUConstants.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/CPUConstants.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/CPUConstants.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/CPUConstants~partial.swiftmodule"
+  },
+  "/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/FAC_6502.swift" : {
+    "const-values" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502.swiftconstvalues",
+    "dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502.d",
+    "diagnostics" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502.dia",
+    "index-unit-output-path" : "/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502.o",
+    "llvm-bc" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502.bc",
+    "object" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502.o",
+    "swift-dependencies" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502.swiftdeps",
+    "swiftmodule" : "/Users/mike/Src/Willowrod/Emulation/FAC_6502/.build/out/Intermediates.noindex/FAC_6502.build/Debug/FAC_6502-t.build/Objects-normal/arm64/FAC_6502~partial.swiftmodule"
+  }
+}

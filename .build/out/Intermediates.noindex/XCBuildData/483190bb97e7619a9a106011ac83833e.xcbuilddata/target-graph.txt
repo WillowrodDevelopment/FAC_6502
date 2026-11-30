@@ -1,0 +1,12 @@
+Target dependency graph (5 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'FAC_6502-product' in project 'FAC_6502'
+➜ Explicit dependency on target 'FAC_6502' in project 'FAC_6502'
+Target 'FAC_6502-product' in project 'FAC_6502'
+➜ Explicit dependency on target 'FAC_6502' in project 'FAC_6502'
+➜ Explicit dependency on target 'FAC_Common-product' in project 'FAC_Common'
+Target 'FAC_6502' in project 'FAC_6502'
+➜ Explicit dependency on target 'FAC_Common-product' in project 'FAC_Common'
+Target 'FAC_Common-product' in project 'FAC_Common'
+➜ Explicit dependency on target 'FAC_Common' in project 'FAC_Common'
+Target 'FAC_Common' in project 'FAC_Common' (no dependencies)

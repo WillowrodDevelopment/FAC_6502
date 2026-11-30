@@ -1,0 +1,27 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "fac_common",
+          "kind" : "fileSystem",
+          "location" : "/Users/mike/Src/Willowrod/Emulation/FAC_Common",
+          "name" : "FAC_Common"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/mike/Src/Willowrod/Emulation/FAC_Common"
+        },
+        "subpath" : "fac_common"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

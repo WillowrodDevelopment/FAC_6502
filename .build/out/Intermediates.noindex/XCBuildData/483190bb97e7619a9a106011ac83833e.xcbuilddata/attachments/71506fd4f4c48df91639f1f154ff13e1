@@ -1,0 +1,10 @@
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Addressing.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Arithmetic.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Control.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Flags.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Logging.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Memory.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Opcodes.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/6502+Process.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/Constants/CPUConstants.swift
+/Users/mike/Src/Willowrod/Emulation/FAC_6502/Sources/FAC_6502/FAC_6502.swift
