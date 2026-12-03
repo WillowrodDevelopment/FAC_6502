@@ -54,7 +54,8 @@ open class FAC_6502: LoggingDelegate {
     public var shouldProcess = false
 
     var frameCompleted = false
-    var frameStarted: TimeInterval = Date().timeIntervalSince1970
+    /// Deadline-based pacing; see FramePacer.
+    var pacer = FramePacer(period: 0.02, now: Date().timeIntervalSince1970)
     
     /// Rolling fps average, shared with the Z80 core (FAK-36 / LIB-04).
     public var frameRateCounter = FrameRateCounter()

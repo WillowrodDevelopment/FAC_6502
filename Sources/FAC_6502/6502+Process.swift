@@ -31,13 +31,12 @@ public extension FAC_6502 {
     
     func render() async {
         if processorSpeed != .paused {
-            let targetTime = frameStarted + (1.0 / Double(processorSpeed.rawValue))
             let now = Date().timeIntervalSince1970
-            if targetTime > now {
-                let sleepNanos = UInt64((targetTime - now) * 1_000_000_000)
-                try? await Task.sleep(nanoseconds: sleepNanos)
+            pacer.setPeriod(1.0 / Double(processorSpeed.rawValue), now: now)
+            let sleep = pacer.nextSleep(now: now)
+            if sleep > 0 {
+                try? await Task.sleep(nanoseconds: UInt64(sleep * 1_000_000_000))
             }
-            frameStarted = Date().timeIntervalSince1970
             frameCompleted = false
         }
     //    if controller.processorSpeed != .unrestricted {
