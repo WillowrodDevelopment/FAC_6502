@@ -56,14 +56,8 @@ open class FAC_6502: LoggingDelegate {
     var frameCompleted = false
     var frameStarted: TimeInterval = Date().timeIntervalSince1970
     
-    /// Frames counted in the current (incomplete) second.
-    var frames = 0
-    /// Frames counted in each of the last `fpsWindowSeconds` completed seconds.
-    var recentSecondFrames: [Int] = []
-    var fpsSecondStart = Date().timeIntervalSince1970
-    /// Matching the Z80 core: the figure is a 10-second rolling average so it
-    /// does not report whichever partial second a frame happened to land in.
-    var fpsWindowSeconds = 10
+    /// Rolling fps average, shared with the Z80 core (FAK-36 / LIB-04).
+    public var frameRateCounter = FrameRateCounter()
     public var fpsValue = 0
     
     public init() {
@@ -93,19 +87,9 @@ open class FAC_6502: LoggingDelegate {
     }
     
     open func fps() async -> Int {
-        let now = Date().timeIntervalSince1970
-        frames += 1
-        guard now - fpsSecondStart >= 1 else { return fpsValue }
-
-        recentSecondFrames.append(frames)
-        if recentSecondFrames.count > fpsWindowSeconds {
-            recentSecondFrames.removeFirst(recentSecondFrames.count - fpsWindowSeconds)
+        if let value = frameRateCounter.tick() {
+            fpsValue = value
         }
-        frames = 0
-        fpsSecondStart = now
-
-        let total = recentSecondFrames.reduce(0, +)
-        fpsValue = Int((Double(total) / Double(recentSecondFrames.count)).rounded())
         return fpsValue
     }
     

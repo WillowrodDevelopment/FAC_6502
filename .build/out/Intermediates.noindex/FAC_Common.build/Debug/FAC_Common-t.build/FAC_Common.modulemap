@@ -1,4 +1,0 @@
-module FAC_Common {
-header "FAC_Common-Swift.h"
-export *
-}

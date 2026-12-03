@@ -1,4 +1,0 @@
-module FAC_6502 {
-header "FAC_6502-Swift.h"
-export *
-}
