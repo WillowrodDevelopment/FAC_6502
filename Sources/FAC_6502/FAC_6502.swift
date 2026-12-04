@@ -44,6 +44,10 @@ open class FAC_6502: LoggingDelegate {
     public var Y: UInt8 = 0x00
     
     public var cycleCount = 0
+
+    // Interrupt lines driven through the `CPU` protocol (XCM-01).
+    public var irqPending = false
+    public var nmiPending = false
     
     public var processorSpeed: ProcessorSpeed = .standard
     
