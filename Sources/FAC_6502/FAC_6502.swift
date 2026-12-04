@@ -57,6 +57,9 @@ open class FAC_6502: LoggingDelegate {
     
     public var shouldProcess = false
 
+    /// The machine this CPU runs in (LIB-02). Weak: the machine owns the CPU.
+    public weak var machine: (any M6502Machine)?
+
     var frameCompleted = false
     /// Deadline-based pacing; see FramePacer.
     var pacer = FramePacer(period: 0.02, now: Date().timeIntervalSince1970)
@@ -91,24 +94,35 @@ open class FAC_6502: LoggingDelegate {
         print("Actual values:\nPC: \(PC.toLog())\nS: \(S.toLog())\nA: \(A.toLog())\nP: \(P.toLog())\nX: \(X.toLog())\nY: \(Y.toLog())")
     }
     
-    open func fps() async -> Int {
+    public func fps() async -> Int {
         if let value = frameRateCounter.tick() {
             fpsValue = value
         }
         return fpsValue
     }
     
-    open func display() async {
-        await fps()
+    public func display() async {
+        if let machine {
+            await machine.display()
+        } else {
+            await fps()
+        }
     }
     
     
-    open func memoryWrite(to: UInt16, value: UInt8) async {
-        await internalMemoryWrite(to: to, value: value)
+    public func memoryWrite(to: UInt16, value: UInt8) async {
+        if let machine {
+            await machine.memoryWrite(to: to, value: value)
+        } else {
+            await internalMemoryWrite(to: to, value: value)
+        }
     }
     
     
-    open func memoryRead(from: UInt16) async -> UInt8 {
+    public func memoryRead(from: UInt16) async -> UInt8 {
+        if let machine {
+            return await machine.memoryRead(from: from)
+        }
         return await internalMemoryRead(from: from)
     }
     
@@ -118,18 +132,16 @@ open class FAC_6502: LoggingDelegate {
         }
     }
     
-    open func handleInterupt() async {
-        
+    public func handleInterupt() async {
+        await machine?.handleInterupt()
     }
     
-    open func preProcess() async {
-
+    public func preProcess() async {
+        await machine?.preProcess()
     }
     
-    open func postProcess() async {
-        if false {
-            print("")
-        }
+    public func postProcess() async {
+        await machine?.postProcess()
     }
     
 }
